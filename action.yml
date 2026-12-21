@@ -1,0 +1,52 @@
+name: 'Asperay AI Crawler & GEO Check'
+description: 'CI/CD gate to verify AI search crawlers (OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot) are not silently blocked after deployment.'
+author: 'Asperay Engineering'
+branding:
+  icon: 'shield'
+  color: 'gray-dark'
+
+inputs:
+  url:
+    description: 'Target URL or domain to audit (e.g. https://example.com)'
+    required: true
+  min-score:
+    description: 'Fail the workflow if readiness score drops below this threshold (0-100)'
+    required: false
+    default: '70'
+  fail-on-block:
+    description: 'Fail the workflow if any major AI crawler returns 403/429 or is blocked in robots.txt'
+    required: false
+    default: 'true'
+  html-report:
+    description: 'Optional output path for the generated single-page HTML audit report'
+    required: false
+    default: ''
+
+outputs:
+  score:
+    description: 'Readiness score (0-100)'
+    value: ${{ steps.audit.outputs.score }}
+  blocked:
+    description: 'Whether any major AI crawler was blocked (true/false)'
+    value: ${{ steps.audit.outputs.blocked }}
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Run Asperay AI Crawler & GEO Audit
+      id: audit
+      shell: bash
+      run: |
+        FLAGS="--no-color --min-score ${{ inputs.min-score }}"
+        if [ "${{ inputs.fail-on-block }}" = "true" ]; then
+          FLAGS="$FLAGS --fail-on-block"
+        fi
+        if [ -n "${{ inputs.html-report }}" ]; then
+          FLAGS="$FLAGS --html ${{ inputs.html-report }}"
+        fi
+        JSON_OUT=$(python3 "${{ github.action_path }}/geo_audit.py" "${{ inputs.url }}" --json || true)
+        SCORE=$(echo "$JSON_OUT" | python3 -c "import json,sys; print(json.load(sys.stdin).get('score', 0))")
+        BLOCKED=$(echo "$JSON_OUT" | python3 -c "import json,sys; print(str(json.load(sys.stdin).get('any_crawler_blocked', False)).lower())")
+        echo "score=$SCORE" >> "$GITHUB_OUTPUT"
+        echo "blocked=$BLOCKED" >> "$GITHUB_OUTPUT"
+        python3 "${{ github.action_path }}/geo_audit.py" "${{ inputs.url }}" $FLAGS

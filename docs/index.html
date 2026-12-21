@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asperay AI Crawler &amp; GEO Benchmark Workbench</title>
+<meta name="description" content="Live public benchmark of 15 leading developer & B2B manufacturing websites audited for AI search crawlability (OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot), llms.txt, and commercial JSON-LD.">
+<style>
+  :root {
+    --bg: #ffffff; --surface: #fafafa; --border: #e5e7eb;
+    --text: #111827; --muted: #6b7280; --accent: #111827;
+    --ok-bg: #dcfce7; --ok-fg: #166534;
+    --warn-bg: #fef3c7; --warn-fg: #92400e;
+    --bad-bg: #fee2e2; --bad-fg: #991b1b;
+  }
+  [data-theme="dark"] {
+    --bg: #0b0d12; --surface: #131720; --border: #232938;
+    --text: #f3f4f6; --muted: #9ca3af; --accent: #ffffff;
+    --ok-bg: #052e16; --ok-fg: #86efac;
+    --warn-bg: #451a03; --warn-fg: #fcd34d;
+    --bad-bg: #450a0a; --bad-fg: #fca5a5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 24px; }
+  .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; }
+  h1 { margin: 6px 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+  .sub { margin: 0; color: var(--muted); font-size: 14px; max-width: 680px; }
+  .actions { display: flex; gap: 10px; align-items: center; }
+  .btn { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .btn.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 22px; }
+  .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; }
+  .kpi .lbl { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .kpi .val { font-size: 28px; font-weight: 800; margin-top: 4px; }
+  .toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; align-items: center; }
+  .toolbar input, .toolbar select { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 13px; }
+  .layout { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; align-items: start; }
+  @media (max-width: 880px) { .layout { grid-template-columns: 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  tbody tr { cursor: pointer; transition: background 0.12s; }
+  tbody tr:hover, tbody tr.active { background: rgba(128,128,128,0.08); }
+  .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+  .ok { background: var(--ok-bg); color: var(--ok-fg); }
+  .warn { background: var(--warn-bg); color: var(--warn-fg); }
+  .bad { background: var(--bad-bg); color: var(--bad-fg); }
+  .detail { padding: 18px 20px; }
+  .detail h2 { margin: 0 0 4px; font-size: 20px; }
+  .meta-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 16px; }
+  .chip { font-size: 12px; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); }
+  .sec-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 16px 0 8px; }
+  .issues { margin: 0; padding-left: 18px; font-size: 13px; }
+  .issues li { margin-bottom: 6px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+  footer { margin-top: 32px; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  footer a { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="kicker">Asperay Open-Source GEO Workbench · Public Benchmark</div>
+      <h1>AI Crawler &amp; Entity Readiness Index</h1>
+      <p class="sub">Zero-dependency public audit across 15 leading developer clouds, SaaS platforms, and B2B manufacturing sites — inspecting <code>robots.txt</code>, live AI crawler HTTP responses, <code>/llms.txt</code>, non-JS HTML, and commercial JSON-LD.</p>
+    </div>
+    <div class="actions">
+      <button class="btn" id="themeBtn">Toggle Theme</button>
+      <a class="btn" href="https://github.com/asperay-geo/ai-crawler-robots-check" target="_blank" rel="noopener">GitHub CLI</a>
+      <a class="btn primary" href="https://geo.asperay.com" target="_blank" rel="noopener">Asperay GEO</a>
+    </div>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="toolbar">
+    <input id="searchInput" type="search" placeholder="Filter brand or domain..." />
+    <select id="catSelect"><option value="">All Categories</option></select>
+    <span style="font-size:12px;color:var(--muted)" id="stamp"></span>
+  </div>
+
+  <div class="layout">
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>Brand</th><th>Category</th><th>Score</th><th>llms.txt</th><th>AI Crawlers</th></tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div class="card detail" id="detail">Loading benchmark data...</div>
+  </div>
+
+  <footer>
+    <span>Run on your own domain: <code>python3 geo_audit.py https://yourdomain.com --html report.html</code></span>
+    <span>Maintained by <a href="https://geo.asperay.com" target="_blank" rel="noopener">Asperay Engineering</a> · MIT License</span>
+  </footer>
+</div>
+
+<script>
+let DATA = null;
+let selectedDomain = null;
+
+function pill(score) {
+  if (score >= 85) return `<span class="pill ok">${score}</span>`;
+  if (score >= 60) return `<span class="pill warn">${score}</span>`;
+  return `<span class="pill bad">${score}</span>`;
+}
+
+function renderKPIs(brands) {
+  const avg = Math.round(brands.reduce((s, b) => s + b.score, 0) / brands.length);
+  const llms = brands.filter(b => b.has_llms_txt).length;
+  const blocked = brands.filter(b => b.any_crawler_blocked).length;
+  const schema = brands.filter(b => (b.commercial_schema_found || []).length > 0).length;
+  document.getElementById('kpis').innerHTML = `
+    <div class="kpi"><div class="lbl">Audited Public Brands</div><div class="val">${brands.length}</div></div>
+    <div class="kpi"><div class="lbl">Average Readiness Score</div><div class="val">${avg} / 100</div></div>
+    <div class="kpi"><div class="lbl">Deployed /llms.txt</div><div class="val">${llms} / ${brands.length}</div></div>
+    <div class="kpi"><div class="lbl">Blocking ≥1 AI Crawler</div><div class="val">${blocked} / ${brands.length}</div></div>
+  `;
+}
+
+function renderDetail(b) {
+  selectedDomain = b.domain;
+  const bots = ['OAI-SearchBot', 'GPTBot', 'PerplexityBot', 'ClaudeBot'].map(name => {
+    const rule = (b.robots_bots || {})[name] || '-';
+    const lv = (b.live_bot_http || {})[name] || { status: 0, ms: 0, blocked: false };
+    const isBad = lv.blocked || String(rule).startsWith('BLOCKED');
+    return `<tr><td><code>${name}</code></td><td>${rule}</td><td>HTTP ${lv.status} (${lv.ms}ms)</td><td><span class="pill ${isBad ? 'bad' : 'ok'}">${isBad ? 'BLOCKED' : 'OK'}</span></td></tr>`;
+  }).join('');
+
+  const issues = (b.issues && b.issues.length)
+    ? b.issues.map(i => `<li>${i}</li>`).join('')
+    : '<li style="color:var(--ok-fg)">No critical crawlability or baseline entity blockers detected.</li>';
+
+  document.getElementById('detail').innerHTML = `
+    <div class="kicker">${b.category}</div>
+    <h2>${b.brand} <span style="font-size:14px;font-weight:500;color:var(--muted)">(${b.domain})</span></h2>
+    <div class="meta-row">
+      <span class="chip">Score: <strong>${b.score}/100</strong></span>
+      <span class="chip">TTFB: <strong>${b.ttfb_ms}ms</strong></span>
+      <span class="chip">Non-JS: <strong>${b.non_js_text_chars} chars</strong></span>
+      <span class="chip">llms.txt: <strong>${b.has_llms_txt ? 'Yes' : 'No'}</strong></span>
+      <span class="chip">sameAs: <strong>${b.has_sameas ? 'Yes' : 'No'}</strong></span>
+    </div>
+    <div class="sec-title">AI Crawler Matrix</div>
+    <table>
+      <thead><tr><th>Bot</th><th>robots.txt</th><th>Live</th><th>State</th></tr></thead>
+      <tbody>${bots}</tbody>
+    </table>
+    <div class="sec-title">Commercial JSON-LD Entities</div>
+    <div class="chip" style="display:inline-block">${(b.commercial_schema_found || []).join(', ') || 'None detected'}</div>
+    <div class="sec-title">Findings</div>
+    <ul class="issues">${issues}</ul>
+  `;
+}
+
+function renderTable() {
+  const q = document.getElementById('searchInput').value.trim().toLowerCase();
+  const cat = document.getElementById('catSelect').value;
+  const list = DATA.brands.filter(b =>
+    (!cat || b.category === cat) &&
+    (!q || b.brand.toLowerCase().includes(q) || b.domain.toLowerCase().includes(q))
+  );
+  const tbody = document.getElementById('tbody');
+  tbody.innerHTML = list.map(b => `
+    <tr class="${b.domain === selectedDomain ? 'active' : ''}" data-dom="${b.domain}">
+      <td><strong>${b.brand}</strong><div style="font-size:11px;color:var(--muted)">${b.domain}</div></td>
+      <td>${b.category}</td>
+      <td>${pill(b.score)}</td>
+      <td>${b.has_llms_txt ? '<span class="pill ok">Yes</span>' : '<span class="pill warn">No</span>'}</td>
+      <td>${b.any_crawler_blocked ? '<span class="pill bad">Blocked</span>' : '<span class="pill ok">All 200</span>'}</td>
+    </tr>
+  `).join('');
+  tbody.querySelectorAll('tr').forEach(tr => {
+    tr.onclick = () => {
+      const hit = DATA.brands.find(x => x.domain === tr.dataset.dom);
+      if (hit) { renderDetail(hit); renderTable(); }
+    };
+  });
+}
+
+document.getElementById('themeBtn').onclick = () => {
+  const root = document.documentElement;
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+};
+document.getElementById('searchInput').oninput = renderTable;
+document.getElementById('catSelect').onchange = renderTable;
+
+fetch('./benchmark-data.json').then(r => r.json()).then(d => {
+  DATA = d;
+  document.getElementById('stamp').textContent = `Updated ${d.generated_at} · CLI v${d.cli_version}`;
+  const cats = [...new Set(d.brands.map(b => b.category))].sort();
+  const sel = document.getElementById('catSelect');
+  cats.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o); });
+  renderKPIs(d.brands);
+  renderDetail(d.brands[0]);
+  renderTable();
+});
+</script>
+</body>
+</html>

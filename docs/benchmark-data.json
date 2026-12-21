@@ -1,0 +1,950 @@
+{
+  "generated_at": "2026-12-21 21:11 UTC",
+  "cli_version": "3.0.0",
+  "total_brands": 15,
+  "brands": [
+    {
+      "audited_at": "2026-12-21T21:10:49Z",
+      "domain": "geo.asperay.com",
+      "target_url": "https://geo.asperay.com",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 2054,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2148,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2100,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 2064,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 1736,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 4969,
+      "jsonld_types": [
+        "Answer",
+        "FAQPage",
+        "Offer",
+        "OfferCatalog",
+        "Organization",
+        "ProfessionalService",
+        "Question",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "FAQPage",
+        "Offer",
+        "Organization",
+        "ProfessionalService"
+      ],
+      "issues": [],
+      "brand": "Asperay GEO",
+      "category": "GEO Engineering"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:46Z",
+      "domain": "cloudflare.com",
+      "target_url": "https://www.cloudflare.com",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 1178,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": true,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 1164,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 1150,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 1164,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 1177,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 4043,
+      "jsonld_types": [
+        "Organization",
+        "SearchAction",
+        "WebPage",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "Organization"
+      ],
+      "issues": [],
+      "brand": "Cloudflare",
+      "category": "Infrastructure"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:50Z",
+      "domain": "jlcpcb.com",
+      "target_url": "https://jlcpcb.com",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 2822,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2829,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2798,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 3115,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 3135,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 3,
+      "has_noindex": false,
+      "non_js_text_chars": 11082,
+      "jsonld_types": [
+        "AggregateRating",
+        "Answer",
+        "Brand",
+        "ContactPoint",
+        "FAQPage",
+        "Organization",
+        "Product",
+        "Question",
+        "SearchAction",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "FAQPage",
+        "Organization",
+        "Product"
+      ],
+      "issues": [],
+      "brand": "JLCPCB",
+      "category": "B2B Manufacturing"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:47Z",
+      "domain": "netlify.com",
+      "target_url": "https://www.netlify.com",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 1727,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": true,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 1831,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 1831,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 1726,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 1832,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 4752,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ImageObject",
+        "ListItem",
+        "Offer",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "SoftwareApplication",
+        "SpeakableSpecification",
+        "WebPage",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "Offer",
+        "Organization",
+        "SoftwareApplication"
+      ],
+      "issues": [],
+      "brand": "Netlify",
+      "category": "Developer Cloud"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:47Z",
+      "domain": "notion.so",
+      "target_url": "https://www.notion.so",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 2129,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2097,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2105,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 2075,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 2069,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 2785,
+      "jsonld_types": [
+        "Offer",
+        "Organization",
+        "SoftwareApplication",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "Offer",
+        "Organization",
+        "SoftwareApplication"
+      ],
+      "issues": [],
+      "brand": "Notion",
+      "category": "Productivity SaaS"
+    },
+    {
+      "audited_at": "2026-12-21T21:11:27Z",
+      "domain": "resend.com",
+      "target_url": "https://resend.com",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 1453,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": true,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2205,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 1474,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 2278,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 2243,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 6969,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ContactPoint",
+        "ImageObject",
+        "ListItem",
+        "Offer",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "Offer",
+        "Organization",
+        "SoftwareApplication"
+      ],
+      "issues": [],
+      "brand": "Resend",
+      "category": "Developer Infra"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:48Z",
+      "domain": "sentry.io",
+      "target_url": "https://sentry.io",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 2372,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": true,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2498,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2281,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 2409,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 2815,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": false,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 2342,
+      "jsonld_types": [
+        "Organization",
+        "PostalAddress",
+        "WebPage"
+      ],
+      "commercial_schema_found": [
+        "Organization"
+      ],
+      "issues": [],
+      "brand": "Sentry",
+      "category": "Developer Tools"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:47Z",
+      "domain": "supabase.com",
+      "target_url": "https://supabase.com",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 1439,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": true,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 1430,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 1462,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 1458,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 1465,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 8445,
+      "jsonld_types": [
+        "ContactPoint",
+        "ImageObject",
+        "Offer",
+        "OfferCatalog",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "SoftwareApplication",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "Offer",
+        "Organization",
+        "Service",
+        "SoftwareApplication"
+      ],
+      "issues": [],
+      "brand": "Supabase",
+      "category": "Developer Cloud"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:47Z",
+      "domain": "vercel.com",
+      "target_url": "https://vercel.com",
+      "score": 100,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 1575,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 1534,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 1438,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 1539,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 1592,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 4195,
+      "jsonld_types": [
+        "ContactPoint",
+        "ImageObject",
+        "Offer",
+        "Organization",
+        "Person",
+        "PostalAddress",
+        "Service",
+        "SoftwareApplication"
+      ],
+      "commercial_schema_found": [
+        "Offer",
+        "Organization",
+        "Service",
+        "SoftwareApplication"
+      ],
+      "issues": [],
+      "brand": "Vercel",
+      "category": "Developer Cloud"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:48Z",
+      "domain": "xometry.com",
+      "target_url": "https://www.xometry.com",
+      "score": 95,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 2470,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2702,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2546,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 2587,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 2671,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": false,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": true,
+      "h1_count": 0,
+      "has_noindex": false,
+      "non_js_text_chars": 254596,
+      "jsonld_types": [
+        "ContactPoint",
+        "EntryPoint",
+        "GeoCoordinates",
+        "ImageObject",
+        "LocalBusiness",
+        "Organization",
+        "OrganizationRole",
+        "Person",
+        "PostalAddress",
+        "SearchAction",
+        "WebSite"
+      ],
+      "commercial_schema_found": [
+        "LocalBusiness",
+        "Organization"
+      ],
+      "issues": [
+        "No /llms.txt manifest detected."
+      ],
+      "brand": "Xometry",
+      "category": "B2B Manufacturing"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:47Z",
+      "domain": "linear.app",
+      "target_url": "https://linear.app",
+      "score": 85,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 1654,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 1750,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2184,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 1747,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 2168,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": false,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 2498,
+      "jsonld_types": [],
+      "commercial_schema_found": [],
+      "issues": [
+        "Missing commercial JSON-LD entities (Organization / Service / Product / Offer)."
+      ],
+      "brand": "Linear",
+      "category": "Developer Tools"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:47Z",
+      "domain": "posthog.com",
+      "target_url": "https://posthog.com",
+      "score": 80,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 1225,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 1279,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 1258,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 1229,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 1272,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": true,
+      "has_canonical": false,
+      "has_meta_desc": true,
+      "has_sameas": false,
+      "h1_count": 0,
+      "has_noindex": false,
+      "non_js_text_chars": 277288,
+      "jsonld_types": [],
+      "commercial_schema_found": [],
+      "issues": [
+        "Missing commercial JSON-LD entities (Organization / Service / Product / Offer).",
+        "Missing <link rel=\"canonical\"> declaration."
+      ],
+      "brand": "PostHog",
+      "category": "Developer Tools"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:50Z",
+      "domain": "protolabs.com",
+      "target_url": "https://www.protolabs.com",
+      "score": 80,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 2099,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": true,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2212,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2289,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 2663,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 2112,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": false,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": false,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 18204,
+      "jsonld_types": [],
+      "commercial_schema_found": [],
+      "issues": [
+        "Missing commercial JSON-LD entities (Organization / Service / Product / Offer).",
+        "No /llms.txt manifest detected."
+      ],
+      "brand": "Protolabs",
+      "category": "B2B Manufacturing"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:49Z",
+      "domain": "pcbway.com",
+      "target_url": "https://www.pcbway.com",
+      "score": 75,
+      "any_crawler_blocked": false,
+      "browser_http": 200,
+      "ttfb_ms": 2349,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "ALLOWED",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "ALLOWED",
+        "Google-Extended": "ALLOWED"
+      },
+      "robots_has_sitemap": false,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 2342,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 2336,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 2340,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 2323,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": false,
+      "has_canonical": false,
+      "has_meta_desc": false,
+      "has_sameas": false,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 17070,
+      "jsonld_types": [],
+      "commercial_schema_found": [],
+      "issues": [
+        "Missing commercial JSON-LD entities (Organization / Service / Product / Offer).",
+        "Missing <link rel=\"canonical\"> declaration.",
+        "No /llms.txt manifest detected."
+      ],
+      "brand": "PCBWay",
+      "category": "B2B Manufacturing"
+    },
+    {
+      "audited_at": "2026-12-21T21:10:47Z",
+      "domain": "figma.com",
+      "target_url": "https://www.figma.com",
+      "score": 50,
+      "any_crawler_blocked": true,
+      "browser_http": 200,
+      "ttfb_ms": 1678,
+      "robots_http": 200,
+      "robots_bots": {
+        "OAI-SearchBot": "ALLOWED",
+        "GPTBot": "BLOCKED (explicit)",
+        "PerplexityBot": "ALLOWED",
+        "ClaudeBot": "BLOCKED (explicit)",
+        "Google-Extended": "BLOCKED (explicit)"
+      },
+      "robots_has_sitemap": false,
+      "robots_has_content_signal": false,
+      "live_bot_http": {
+        "OAI-SearchBot": {
+          "status": 200,
+          "ms": 1680,
+          "blocked": false
+        },
+        "GPTBot": {
+          "status": 200,
+          "ms": 1684,
+          "blocked": false
+        },
+        "PerplexityBot": {
+          "status": 200,
+          "ms": 1680,
+          "blocked": false
+        },
+        "ClaudeBot": {
+          "status": 200,
+          "ms": 1681,
+          "blocked": false
+        }
+      },
+      "has_llms_txt": false,
+      "has_canonical": true,
+      "has_meta_desc": true,
+      "has_sameas": false,
+      "h1_count": 1,
+      "has_noindex": false,
+      "non_js_text_chars": 3820,
+      "jsonld_types": [],
+      "commercial_schema_found": [],
+      "issues": [
+        "robots.txt blocks GPTBot (BLOCKED (explicit)).",
+        "robots.txt blocks ClaudeBot (BLOCKED (explicit)).",
+        "robots.txt blocks Google-Extended (BLOCKED (explicit)).",
+        "Missing commercial JSON-LD entities (Organization / Service / Product / Offer).",
+        "No /llms.txt manifest detected."
+      ],
+      "brand": "Figma",
+      "category": "Design SaaS"
+    }
+  ]
+}
